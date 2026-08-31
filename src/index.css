@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+  
+  body {
+    background-color: #F4F4F4;
+    color: #1F4E63;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  
+  /* Prevent iOS auto-zoom on form focus */
+  input, select, textarea {
+    font-size: 16px;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Clash Display', 'Inter', sans-serif;
+    color: #1F4E63;
+  }
+}
+
+@layer components {
+  /* Brand Glass Effect */
+  .glass {
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    background-color: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(31, 78, 99, 0.1);
+  }
+  
+  .glass-card {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(31, 78, 99, 0.08);
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px rgba(31, 78, 99, 0.06);
+    transition: all 0.3s ease;
+  }
+  
+  .glass-card:hover {
+    box-shadow: 0 12px 40px rgba(31, 78, 99, 0.1);
+    border-color: rgba(224, 101, 47, 0.2);
+  }
+  
+  /* Brand Gradient Text */
+  .gradient-text {
+    background: linear-gradient(135deg, #1F4E63 0%, #E0652F 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  /* Buttons */
+  .btn-primary {
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #1F4E63 0%, #163E52 100%);
+    color: white;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #2A6F8F 0%, #1F4E63 100%);
+    box-shadow: 0 10px 30px rgba(31, 78, 99, 0.2);
+    transform: scale(1.05);
+  }
+  
+  .btn-accent {
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #E0652F 0%, #F07A45 100%);
+    color: white;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-accent:hover {
+    box-shadow: 0 10px 30px rgba(224, 101, 47, 0.2);
+    transform: scale(1.05);
+  }
+  
+  .btn-outline {
+    padding: 0.75rem 2rem;
+    border: 2px solid #1F4E63;
+    color: #1F4E63;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-outline:hover {
+    background-color: #1F4E63;
+    color: white;
+    border-color: #1F4E63;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .text-brand-teal {
+    color: #1F4E63;
+  }
+  
+  .text-brand-orange {
+    color: #E0652F;
+  }
+  
+  .bg-brand-teal {
+    background-color: #1F4E63;
+  }
+  
+  .bg-brand-orange {
+    background-color: #E0652F;
+  }
+  
+  .border-brand-teal {
+    border-color: #1F4E63;
+  }
+  
+  .border-brand-orange {
+    border-color: #E0652F;
+  }
+}
