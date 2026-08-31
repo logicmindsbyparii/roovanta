@@ -46,18 +46,7 @@ const InteractiveGrid = ({ colors }) => {
 
       ctx.lineWidth = 1
 
-      // 1. Draw Faint Sub-grid
-      ctx.beginPath()
-      ctx.strokeStyle = `${primaryColor}08` // Very faint
-      for(let x = 0; x <= canvas.width; x += subGridSize) {
-        ctx.moveTo(x, 0)
-        ctx.lineTo(x, canvas.height)
-      }
-      for(let y = 0; y <= canvas.height; y += subGridSize) {
-        ctx.moveTo(0, y)
-        ctx.lineTo(canvas.width, y)
-      }
-      ctx.stroke()
+      // 1. Faint subgrid removed for performance optimization
 
       // 2. Draw Main Grid
       ctx.beginPath()

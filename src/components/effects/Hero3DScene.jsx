@@ -124,9 +124,8 @@ const Hero3DScene = () => {
     >
       <PerspectiveCamera makeDefault position={[0, 0, 9]} fov={42} />
       <CameraRig />
-      <Environment preset="city" environmentIntensity={0.25} />
       
-      <ambientLight intensity={0.4} />
+      <ambientLight intensity={0.8} />
       <spotLight position={[4, 6, 4]} angle={0.2} penumbra={1} intensity={0.5} />
       <pointLight position={[-2, 3, 3]} intensity={0.3} />
       <pointLight position={[0, -1, 5]} intensity={0.2} color="#E8651A" />
@@ -137,7 +136,7 @@ const Hero3DScene = () => {
       
       <Float speed={1.2} rotationIntensity={0.2} floatIntensity={0.6}>
         <Ring args={[2, 2.2, 40]} position={[0, 0, -3]}>
-          <MeshDistortMaterial color="#E8651A" speed={2} distort={0.12} transparent opacity={0.05} wireframe />
+          <meshStandardMaterial color="#E8651A" transparent opacity={0.1} wireframe />
         </Ring>
       </Float>
     </Canvas>
