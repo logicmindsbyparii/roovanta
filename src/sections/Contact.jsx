@@ -6,6 +6,9 @@ import { AnimatedTextReveal } from '../components/effects/Typography'
 
 gsap.registerPlugin(ScrollTrigger) 
 
+// Enquiries open in WhatsApp to this number (country code first, digits only)
+const WHATSAPP_NUMBER = '919726946138'
+
 const Contact = () => {
   const sectionRef = useRef(null)
   const titleRef = useRef(null)
@@ -75,16 +78,25 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    console.log('Form submitted:', formData)
+
+    const text = [
+      'New enquiry from the Roovanta website',
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      formData.phone && `Phone: ${formData.phone}`,
+      formData.projectType && `Project type: ${formData.projectType}`,
+      `Message: ${formData.message}`,
+    ].filter(Boolean).join('\n')
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`
+
+    // Fall back to the same tab if the browser blocks the new one
+    const opened = window.open(url, '_blank')
+    if (opened) opened.opener = null
+    else window.location.href = url
+
+    // The form keeps its values: the visitor still has to press Send in WhatsApp
     setShowSuccess(true)
-    setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      projectType: '',
-      message: '',
-    })
-    setTimeout(() => setShowSuccess(false), 4000)
+    setTimeout(() => setShowSuccess(false), 8000)
   }
 
   const contactInfo = [
@@ -293,7 +305,7 @@ const Contact = () => {
                   e.currentTarget.style.backgroundColor = colors.primary
                 }}
               >
-                Send Message →
+                Send on WhatsApp →
               </button>
             </form>
           </div>
@@ -394,8 +406,8 @@ const Contact = () => {
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600 text-lg">✓</div>
             <div>
-              <p className="font-semibold text-[#0D2B3E]">Message Sent!</p>
-              <p className="text-xs text-[#5C7A8C]">We'll get back to you soon.</p>
+              <p className="font-semibold text-[#0D2B3E]">Almost done!</p>
+              <p className="text-xs text-[#5C7A8C]">Press Send in WhatsApp to deliver your message.</p>
             </div>
           </div>
         </motion.div>
