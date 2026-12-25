@@ -22,8 +22,8 @@ const PROJECTS = [
     image: 'https://images.unsplash.com/photo-1511886929837-354d827aae26?w=1920&auto=format&fit=crop&q=90',
     gallery: [
       'https://images.unsplash.com/photo-1511886929837-354d827aae26?w=1200&auto=format&fit=crop&q=90',
-      'https://images.unsplash.com/photo-1576189569036-7c9802878d6e?w=1200&auto=format&fit=crop&q=90',
-      'https://images.unsplash.com/photo-1605335198943-7f28ed6f78f8?w=1200&auto=format&fit=crop&q=90',
+      'https://images.unsplash.com/photo-1511882150382-421056c89033?w=1200&auto=format&fit=crop&q=90',
+      'https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1200&auto=format&fit=crop&q=90',
     ],
     features: [
       'Specialized Structural Safety',
@@ -95,7 +95,7 @@ const PROJECTS = [
     image: 'https://images.unsplash.com/photo-1518002171953-a080ee817e1f?w=1920&auto=format&fit=crop&q=90',
     gallery: [
       'https://images.unsplash.com/photo-1518002171953-a080ee817e1f?w=1200&auto=format&fit=crop&q=90',
-      'https://images.unsplash.com/photo-1600607688969-a5bfcd64bd40?w=1200&auto=format&fit=crop&q=90',
+      'https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=1200&auto=format&fit=crop&q=90',
     ],
     features: [
       'Large Meditation Halls',
@@ -200,7 +200,7 @@ const PROJECTS = [
     image: 'https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?w=1920&auto=format&fit=crop&q=90',
     gallery: [
       'https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?w=1200&auto=format&fit=crop&q=90',
-      'https://images.unsplash.com/photo-1505993597083-3bab85688506?w=1200&auto=format&fit=crop&q=90',
+      'https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?w=1200&auto=format&fit=crop&q=90',
     ],
     features: [
       'Ultra Fast-Track Execution',

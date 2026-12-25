@@ -75,7 +75,7 @@ const SERVICES = [
     category: 'PMC Services',
     tagline: 'RCC Buildings, Industrial, and Infrastructure',
     description: 'Robust civil and structural project management, ensuring structural integrity, safety, and compliance.',
-    image: 'https://images.unsplash.com/photo-1541888086425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop',
     icon: '🏗️',
     accent: '#0D2B3E',
     stats: [

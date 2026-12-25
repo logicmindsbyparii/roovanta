@@ -189,6 +189,7 @@ const Hero = () => {
 
   return (
     <section 
+      id="home"
       ref={containerRef}
       className="relative w-full overflow-hidden bg-gray-50 bg-opacity-50"
       style={{ height: '100vh' }}
